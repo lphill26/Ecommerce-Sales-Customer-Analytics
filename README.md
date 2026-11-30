@@ -3,7 +3,7 @@ A portfolio project using Microsoft SQL Server and Power BI to
 analyze e-commerce sales, product performance, and customer purchasing
 behaviour.
 
-![Power BI Dashboard](Dashboard.png)
+<img width="620" height="355" alt="Dashboard" src="https://github.com/user-attachments/assets/b14f54b3-eb22-40c9-8f20-1b623fe8c743" />
 
 ## Project Overview
 This project uses a relational e-commerce database to answer practical
